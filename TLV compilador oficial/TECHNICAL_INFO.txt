@@ -1,0 +1,166 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║           TECH LINK VIEWER 4.0 - INFORMACIÓN TÉCNICA                ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📋 RESUMEN DEL PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Nombre:          Tech Link Viewer
+Versión:         4.0
+Tipo:            Aplicación de Escritorio (GUI)
+Plataforma:      Windows 11/10
+Framework:       PyQt6
+Lenguaje:        Python 3.13
+Compilador:      PyInstaller 6.14.2
+Tamaño:          ~37 MB (ejecutable standalone)
+Licencia:        MIT License
+
+🔧 TECNOLOGÍAS UTILIZADAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• PyQt6 6.7.1          - Framework de interfaz gráfica
+• Python 3.13          - Lenguaje de programación
+• PyInstaller 6.14.2   - Empaquetador de aplicaciones
+• JSON                 - Almacenamiento de datos
+• Logging              - Sistema de registros
+• UUID                 - Generación de identificadores únicos
+
+📦 ESTRUCTURA DE ARCHIVOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TLV compilador oficial/
+├── TechLinkViewer.exe     - Ejecutable principal (37 MB)
+├── data/                   - Carpeta de datos
+│   ├── links.json         - Base de datos de enlaces
+│   ├── notas.json         - Notas del usuario
+│   └── grupos_sn.json     - Grupos de ServiceNow
+├── Images/                 - Recursos visuales
+│   ├── logo.ico           - Icono de la aplicación
+│   ├── logo.png           - Logo PNG
+│   ├── fondo.jpg          - Imagen de fondo
+│   └── icono de categorias.png
+├── README.txt             - Manual de usuario
+├── LICENSE.txt            - Licencia MIT
+├── TECHNICAL_INFO.txt     - Este archivo
+└── Iniciar TLV.bat        - Lanzador alternativo
+
+⚙️ CARACTERÍSTICAS IMPLEMENTADAS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Gestión de Enlaces:
+  • Crear, editar, eliminar enlaces
+  • Categorización y etiquetado (tags)
+  • Búsqueda inteligente con scoring
+  • Validación de URLs
+  • Timestamps automáticos
+  • Importación/Exportación JSON
+
+✓ Sistema de Favoritos:
+  • Marcar enlaces como favoritos
+  • Panel lateral de favoritos
+  • Pestaña dedicada de favoritos
+  • Filtrado por favoritos
+  • Sincronización automática entre vistas
+
+✓ Drag & Drop:
+  • Reordenamiento de enlaces mediante arrastre
+  • Persistencia del orden
+  • Campo 'orden' en base de datos
+  • Migración automática de datos
+
+✓ Interfaz de Usuario:
+  • Tema oscuro moderno (Fluent Design)
+  • 4 pestañas principales (Enlaces, Favoritos, Notas, Grupos SN)
+  • Notificaciones toast elegantes
+  • Efectos visuales (translucidez, blur)
+  • Tabla personalizada con columnas ajustables
+  • Panel lateral colapsable
+
+✓ Gestión de Notas:
+  • Editor de notas con Markdown
+  • Guardado automático
+  • Búsqueda de notas
+  • Categorización
+
+✓ Grupos ServiceNow:
+  • Visualización de grupos
+  • Información detallada (responsabilidades, miembros, etc.)
+  • Búsqueda y filtrado
+  • Tipografía aumentada para mejor legibilidad
+
+✓ Atajos de Teclado:
+  • Navegación rápida entre pestañas
+  • Gestión de enlaces
+  • Control de favoritos
+  • Acceso a funciones comunes
+
+🔐 SEGURIDAD Y DATOS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Almacenamiento local en formato JSON
+• Sin conexión a Internet requerida
+• Sin telemetría ni tracking
+• Backups automáticos antes de operaciones críticas
+• Validación de datos en todas las operaciones
+• Logging detallado para debugging
+
+📊 RENDIMIENTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+• Inicio rápido (~2-3 segundos)
+• Búsqueda instantánea con debouncing
+• Carga lazy de imágenes
+• Gestión eficiente de memoria
+• Sin dependencias externas en runtime
+
+🐛 DEBUGGING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Los logs se generan automáticamente durante la ejecución.
+Para habilitar logs detallados, ejecutar desde consola:
+
+  TechLinkViewer.exe --debug
+
+Niveles de log:
+  • INFO  - Operaciones normales
+  • WARNING - Advertencias no críticas
+  • ERROR - Errores manejados
+  • CRITICAL - Errores críticos
+
+🔄 ACTUALIZACIONES RECIENTES (v4.0)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[27/10/2025]
+  ✓ Sistema completo de favoritos
+  ✓ Nueva pestaña dedicada a favoritos
+  ✓ Drag-and-drop para reordenar enlaces
+  ✓ Campo 'orden' en base de datos
+  ✓ Tipografía aumentada en ServiceNow
+  ✓ Eliminación de secciones SLA y Herramientas
+  ✓ Migración automática de datos
+  ✓ Mejoras en notificaciones toast
+  ✓ Atajos de teclado actualizados
+
+📞 SOPORTE Y CONTACTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Para reportar problemas, solicitar características o contribuir:
+• Abrir la aplicación y usar "Acerca de"
+• Revisar los logs en caso de errores
+• Mantener backups de la carpeta data/
+
+🎯 ROADMAP FUTURO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Características planificadas:
+  □ Sincronización en la nube
+  □ Extensiones de navegador
+  □ Temas personalizables
+  □ Exportación a PDF
+  □ API REST
+  □ Versión web
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Desarrollado con ❤️ usando Python y PyQt6
+Copyright © 2025 - Todos los derechos reservados
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

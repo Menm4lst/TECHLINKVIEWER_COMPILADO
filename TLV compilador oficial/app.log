@@ -1,0 +1,38 @@
+2025-10-27 09:31:44,693 - app.ui_main - INFO - Iniciando aplicación TLV 4.0
+2025-10-27 09:31:44,803 - app.ui_main - INFO - Usando archivo de datos: C:\Users\Antware\OneDrive\Desktop\PROYECTOS DEV\TLV_4.0\TLV compilador oficial\data\links.json
+2025-10-27 09:31:44,809 - app.utils.io - INFO - JSON cargado correctamente desde: C:\Users\Antware\OneDrive\Desktop\PROYECTOS DEV\TLV_4.0\TLV compilador oficial\data\links.json
+2025-10-27 09:31:44,809 - app.utils.io - INFO - Estructura JSON válida
+2025-10-27 09:31:44,814 - app.views.main_window - INFO - Fondo translúcido configurado correctamente con fondo.jpg
+2025-10-27 09:31:45,424 - app.widgets.favoritos_widget - INFO - Widget de favoritos inicializado
+2025-10-27 09:31:45,425 - app.widgets.favoritos_widget - INFO - Favoritos refrescados: 0 enlaces
+2025-10-27 09:31:45,445 - app.views.main_window - INFO - Panel de categorías configurado con fondo sólido limpio
+2025-10-27 09:31:45,557 - app.views.main_window - INFO - Pestaña de favoritos refrescada: 0 enlaces
+2025-10-27 09:31:45,582 - app.utils.io - INFO - JSON cargado correctamente desde: data\notas.json
+2025-10-27 09:31:45,584 - app.widgets.notes_widget - INFO - Cargadas 1 notas
+2025-10-27 09:31:45,584 - app.widgets.notes_widget - INFO - Widget de notas inicializado
+2025-10-27 09:31:45,779 - app.widgets.toast_notification - INFO - ToastManager inicializado
+2025-10-27 09:31:45,779 - app.widgets.toast_notification - INFO - Sistema global de toasts inicializado
+2025-10-27 09:31:45,779 - app.views.main_window - INFO - Ventana principal inicializada
+2025-10-27 09:31:46,142 - app.ui_main - INFO - Aplicación iniciada correctamente
+2025-10-27 09:31:46,794 - app.widgets.toast_notification - INFO - Toast info: 🚀 ¡Bienvenido a TECH LINK VIEWER! 12 enlaces cargados
+2025-10-27 09:33:54,545 - app.utils.io - INFO - JSON guardado correctamente en: C:\Users\Antware\OneDrive\Desktop\PROYECTOS DEV\TLV_4.0\TLV compilador oficial\data\links.json
+2025-10-27 09:33:54,546 - app.views.main_window - INFO - Aplicación cerrada correctamente
+2025-10-27 09:34:01,433 - app.ui_main - INFO - Iniciando aplicación TLV 4.0
+2025-10-27 09:34:01,880 - app.ui_main - INFO - Usando archivo de datos: C:\Users\Antware\OneDrive\Desktop\PROYECTOS DEV\TLV_4.0\TLV compilador oficial\data\links.json
+2025-10-27 09:34:01,886 - app.utils.io - INFO - JSON cargado correctamente desde: C:\Users\Antware\OneDrive\Desktop\PROYECTOS DEV\TLV_4.0\TLV compilador oficial\data\links.json
+2025-10-27 09:34:01,886 - app.utils.io - INFO - Estructura JSON válida
+2025-10-27 09:34:01,890 - app.views.main_window - INFO - Fondo translúcido configurado correctamente con fondo.jpg
+2025-10-27 09:34:02,796 - app.widgets.favoritos_widget - INFO - Widget de favoritos inicializado
+2025-10-27 09:34:02,796 - app.widgets.favoritos_widget - INFO - Favoritos refrescados: 0 enlaces
+2025-10-27 09:34:02,810 - app.views.main_window - INFO - Panel de categorías configurado con fondo sólido limpio
+2025-10-27 09:34:02,914 - app.views.main_window - INFO - Pestaña de favoritos refrescada: 0 enlaces
+2025-10-27 09:34:02,941 - app.utils.io - INFO - JSON cargado correctamente desde: data\notas.json
+2025-10-27 09:34:02,942 - app.widgets.notes_widget - INFO - Cargadas 1 notas
+2025-10-27 09:34:02,942 - app.widgets.notes_widget - INFO - Widget de notas inicializado
+2025-10-27 09:34:03,085 - app.widgets.toast_notification - INFO - ToastManager inicializado
+2025-10-27 09:34:03,085 - app.widgets.toast_notification - INFO - Sistema global de toasts inicializado
+2025-10-27 09:34:03,085 - app.views.main_window - INFO - Ventana principal inicializada
+2025-10-27 09:34:03,324 - app.ui_main - INFO - Aplicación iniciada correctamente
+2025-10-27 09:34:04,095 - app.widgets.toast_notification - INFO - Toast info: 🚀 ¡Bienvenido a TECH LINK VIEWER! 12 enlaces cargados
+2025-10-27 09:34:08,560 - app.utils.io - INFO - JSON guardado correctamente en: C:\Users\Antware\OneDrive\Desktop\PROYECTOS DEV\TLV_4.0\TLV compilador oficial\data\links.json
+2025-10-27 09:34:08,561 - app.views.main_window - INFO - Aplicación cerrada correctamente
